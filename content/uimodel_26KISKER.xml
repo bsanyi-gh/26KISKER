@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="26KISKER" info="Bevallás a kiskereskedelmi adóról és adóelőlegről" mainDocumentId="26KISKER" major="1" minor="0" mukodesiMod="NORMAL" name="26KISKER" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a kiskereskedelmi adóról és adóelőlegről" webName="26KISKER" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="26KISKER" info="Bevallás a kiskereskedelmi adóról és adóelőlegről" mainDocumentId="26KISKER" major="2" minor="0" mukodesiMod="NORMAL" name="26KISKER" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a kiskereskedelmi adóról és adóelőlegről" webName="26KISKER" webOnell="false">
     <Form id="26KISKER" name="26KISKER" webDefaultLength="4" webInfo="Bevallás a kiskereskedelmi adóról és adóelőlegről" webName="26KISKER">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -4337,24 +4337,28 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>289</CalcId>
+            <CalcId>463</CalcId>
             <CalcId>262</CalcId>
             <CalcId>261</CalcId>
             <Msg>Az ELŐLEG Menüpont akkor tölthető ki, HA az Azonosító adatok Menüpontban  - a ""Bevallás jellege"" mező = (H vagy üres), ÉS  - a "Bevallás Benyújtásának oka" kódkocka értéke = 1. (Hibakód=&lt;M200&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
             <CalcId>290</CalcId>
+            <CalcId>464</CalcId>
             <CalcId>263</CalcId>
             <CalcId>265</CalcId>
             <Msg>Az ELSZÁMOLÁS Menüpont akkor tölthető ki, HA az Azonosító adatok Menüpontban a "Bevallás Benyújtásának oka" kódkocka értéke = (2 vagy 4). (Hibakód=&lt;M201&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
             <CalcId>384</CalcId>
+            <CalcId>465</CalcId>
             <CalcId>5</CalcId>
             <CalcId>141</CalcId>
             <Msg>Az Önellenőrzés Menüpont akkor tölthető ki, ha az [Azonosító adatok] Menüpontban a Bevallás jellemzői között a "Bevallás jellege" mező értéke = O. (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="warning">
             <CalcId>452</CalcId>
+            <CalcId>466</CalcId>
             <CalcId>400</CalcId>
             <Msg>A PLATFORM Menüpont akkor tölthető ki, HA az Azonosító adatok Menüpontban a "Bevallás Benyújtásának oka" kódkocka értéke = (3 vagy 4). (Hibakód=&lt;M300&gt;)</Msg>
         </Message>
